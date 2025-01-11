@@ -3,7 +3,8 @@ import nodemailer from "nodemailer";
 export default async function handler(req, res) {
   const allowedOrigins = [
     "https://qualipact.com",
-    "https://www.qualipact.com"
+    "https://www.qualipact.com",
+    "https://www.qualipact.in"
   ];
 
   const origin = req.headers.origin;
